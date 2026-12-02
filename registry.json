@@ -47,6 +47,42 @@
       "sha256": "ff6ba8a7e738f13c229f96e970d3f12368ff9321380b24d8b45f23d6cb1cb9dc",
       "author": "GfxAoVivo",
       "official": true
+    },
+    {
+      "name": "song-lyrics",
+      "displayName": "Song Lyrics",
+      "description": "Song lyrics for live services, one slide at a time with title and CCLI credit. Paste the songs into the panel and click through the slides.",
+      "category": "church",
+      "version": "1.0.0",
+      "preview": "previews/song-lyrics.png",
+      "zip": "widgets/song-lyrics-1.0.0.zip",
+      "sha256": "127d08c906b5a929a9ed51a94e3cf51628d646a3febfbd070eed5b44429b9141",
+      "author": "GfxAoVivo",
+      "official": true
+    },
+    {
+      "name": "bible-verse",
+      "displayName": "Bible Verse",
+      "description": "A Bible verse card with reference and text for sermons and readings. Prepare the verses before the service and show them with one click.",
+      "category": "church",
+      "version": "1.0.0",
+      "preview": "previews/bible-verse.png",
+      "zip": "widgets/bible-verse-1.0.0.zip",
+      "sha256": "09e8424ca38e9f2d5e57f9103bb5f0d96d16c022f527250c9f45bb197961ec8f",
+      "author": "GfxAoVivo",
+      "official": true
+    },
+    {
+      "name": "service-countdown",
+      "displayName": "Service Countdown",
+      "description": "A full-screen \"We begin in\" countdown to the service start time, with title and subtitle.",
+      "category": "church",
+      "version": "1.0.0",
+      "preview": "previews/service-countdown.png",
+      "zip": "widgets/service-countdown-1.0.0.zip",
+      "sha256": "d0b7898cb23b5dfe8e9aced50d32b7340ea63dfd394a56be07a960e4cdca535b",
+      "author": "GfxAoVivo",
+      "official": true
     }
   ]
 }
