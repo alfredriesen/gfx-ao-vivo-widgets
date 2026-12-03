@@ -3,12 +3,12 @@
     {
       "name": "lower-third",
       "displayName": "Lower Third",
-      "description": "A name and title banner that wipes in from the left. Can hide itself after a few seconds.",
+      "description": "A name and title banner that wipes in from the left. Can hide itself after a few seconds. Keeps a name list, which the live assistant uses to propose lower thirds.",
       "category": "talk",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "preview": "previews/lower-third.png",
-      "zip": "widgets/lower-third-1.2.0.zip",
-      "sha256": "345b702fba14aaff751a434c876fa8165d9ae0fcb51f58f33e40cc7ee6ac7817",
+      "zip": "widgets/lower-third-1.3.0.zip",
+      "sha256": "13fa9004199c8f37a10fadf2de942115bbd3bed17b50d34ce89d600fe1f6912c",
       "author": "GfxAoVivo",
       "official": true
     },
@@ -81,6 +81,18 @@
       "preview": "previews/service-countdown.png",
       "zip": "widgets/service-countdown-1.0.0.zip",
       "sha256": "d0b7898cb23b5dfe8e9aced50d32b7340ea63dfd394a56be07a960e4cdca535b",
+      "author": "GfxAoVivo",
+      "official": true
+    },
+    {
+      "name": "notice",
+      "displayName": "Notice",
+      "description": "A notice card in the top-right corner for parts of the service and announcements. Prepare the order of service before; the live assistant proposes each part as it starts.",
+      "category": "church",
+      "version": "1.0.0",
+      "preview": "previews/notice.png",
+      "zip": "widgets/notice-1.0.0.zip",
+      "sha256": "75255b9f419f3b69c5bade551879b6e6355bb818c6554f5754b580825afc31ec",
       "author": "GfxAoVivo",
       "official": true
     }
